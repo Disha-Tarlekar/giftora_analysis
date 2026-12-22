@@ -2,7 +2,7 @@
 
 ![SQL](https://shields.io)
 ![Power BI](https://shields.io)
-![Python](https://shields.io)
+
 
 ## 📌 Business Context & Problem Statement
 **Giftora** is an Indian direct-to-consumer (D2C) online gifting platform offering curated hampers, personalized gifts, flowers, and celebration boxes. Despite healthy top-of-funnel traffic, the product and growth teams needed visibility into where shoppers drop off during the purchase journey, which acquisition channels drive high-intent buyers, and how post-purchase operations impact repeat retention.
@@ -37,17 +37,17 @@ The analysis spans **30,000 customers**, **80,000 sessions**, **369,051 clickstr
 ### Page 1: Executive Revenue & Product Performance
 Tracks **₹5.65 Cr Gross Revenue**, **₹5.43 Cr Net Revenue**, **₹3,491 AOV**, monthly festive seasonality (peaking in October–November), top gift categories, and repeat vs. one-time buyer revenue splits.
 
-![Page 1 — Executive Overview](images/page1_executive_overview.png)
+![Page 1 — Executive Overview](images/executive_overview.png)
 
 ### Page 2: Purchase Funnel & Acquisition Analysis
 Visualizes the end-to-end conversion funnel (**20.25% session conversion**), isolates the **40.40% cart abandonment** and **45.40% checkout drop-off** leaks, and compares channel efficiency across Organic, Social Media, Paid Search, Direct, Email, and Referral.
 
-![Page 2 — Funnel & Acquisition](images/page2_funnel_acquisition.png)
+![Page 2 — Funnel & Acquisition](images/funnel_acquisition.png)
 
 ### Page 3: Payments, Refunds & Operations
 Diagnoses the **59.39% payment gateway failure rate** across payment methods, breaks down **₹22.16L in refund leakage** by root cause, tracks monthly refund spikes, and monitors category-level customer ratings (**4.02 ★** average).
 
-![Page 3 — Payments & Operations](images/page3_payments_operations.png)
+![Page 3 — Payments & Operations](images/payments_operations.png)
 
 ---
 
