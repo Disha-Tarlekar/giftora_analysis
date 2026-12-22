@@ -1,8 +1,5 @@
 # 🎁 Giftora — E-Commerce Customer Behaviour & Purchase Journey Analysis
 
-![SQL](https://shields.io)
-![Power BI](https://shields.io)
-
 
 ## 📌 Business Context & Problem Statement
 **Giftora** is an Indian direct-to-consumer (D2C) online gifting platform offering curated hampers, personalized gifts, flowers, and celebration boxes. Despite healthy top-of-funnel traffic, the product and growth teams needed visibility into where shoppers drop off during the purchase journey, which acquisition channels drive high-intent buyers, and how post-purchase operations impact repeat retention.
@@ -82,12 +79,11 @@ Diagnoses the **59.39% payment gateway failure rate** across payment methods, br
 Giftora-Ecommerce-Funnel-Analysis/
 ├── README.md                         # Project documentation & executive summary
 ├── Giftora_Dashboard.pbix            # Interactive 3-page Power BI report
-├── sql/
-│   └── giftora_analysis.sql          # Complete MySQL analysis script (Q1–Q8)
+├── giftora_analysis.sql          # Complete MySQL analysis script (Q1–Q8)
 └── images/
-    ├── page1_executive_overview.png  # Dashboard Page 1 screenshot
-    ├── page2_funnel_acquisition.png  # Dashboard Page 2 screenshot
-    └── page3_payments_operations.png # Dashboard Page 3 screenshot
+    ├── executive_overview.png  # Dashboard Page 1 screenshot
+    ├── funnel_acquisition.png  # Dashboard Page 2 screenshot
+    └── payments_operations.png # Dashboard Page 3 screenshot
 ```
 
 ---
